@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 2 110 40" width="110" height="40">
+  <g fill="none" stroke="#2A2F8F" stroke-width="4.2" stroke-linecap="round">
+    <path d="M7 12v15a10 10 0 0 0 20 0V9"/>
+    <path d="M14 9v18a3 3 0 0 0 6 0V16"/>
+    <path d="M7 12a9 9 0 0 1 13-7"/>
+  </g>
+  <text x="34" y="32" font-family="Poppins, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="600" fill="#2A2F8F" letter-spacing="-0.3">urpay</text>
+</svg>
